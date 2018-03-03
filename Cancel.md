@@ -1,3 +1,4 @@
+```javascript
 const workers = new babyWorkers;
 
 // Console Time
@@ -17,3 +18,4 @@ runMe.cancel();
 workers.complete((error) => {
     console.log('Worker was canceled so workers.complete is never called');
 });
+```
