@@ -1,4 +1,4 @@
-`
+```
 const babyWorkers = require('../workers');
 
 const workers = new babyWorkers;
@@ -99,4 +99,4 @@ workers.complete((error) => {
 	 // Console Time
 	 console.timeEnd('time');
 });
-`
+```
