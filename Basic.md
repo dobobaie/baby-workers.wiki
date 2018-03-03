@@ -1,4 +1,5 @@
-`const babyWorkers = require('../workers');
+`
+const babyWorkers = require('../workers');
 
 const workers = new babyWorkers;
 
