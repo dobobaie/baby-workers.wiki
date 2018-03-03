@@ -1,4 +1,4 @@
-```
+```javascript
 const babyWorkers = require('../workers');
 
 const workers = new babyWorkers;
