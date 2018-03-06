@@ -1,3 +1,11 @@
+## Description
+`workers.create((worker) => worker.pop()).run();` This is the most important thing to hold back !
+
+* `create` allows to create a new worker from `workers`
+* `run` allows to execute worker
+* `pop` allows to stop worker in callback (it can call anywhere)
+
+## Demo
 ```javascript
 const workers = new babyWorkers;
 
