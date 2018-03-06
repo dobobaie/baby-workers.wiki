@@ -1,3 +1,10 @@
+## Description
+When you launch a worker from: `run` or `stack` or `next` or `exec` or `delay` or `interval` or `reply` function or with `all` function, theses functions return a `Promise` because `Baby-worker` do not replace `Promise`, it works with `Promise` !
+
+## Why
+`Promise` help you to manage your function asynchronously and with `Baby-worker` you can manage all your flow and all your function in a pyramidal mode and easily.
+
+## Demo
 ```javascript
 const workers = new babyWorkers;
 
