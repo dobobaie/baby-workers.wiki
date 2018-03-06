@@ -1,3 +1,11 @@
+## Description
+`Cancel` function allows to cancel a `PARENT` worker.
+
+## Why
+When you create a worker automatically a virtual worker is created at the root/parent of current worker.
+So, if you never used a worker whereas it is created, baby-worker will never stop and events will never called.
+
+## Demo
 ```javascript
 const workers = new babyWorkers;
 
